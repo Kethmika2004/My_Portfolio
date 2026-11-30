@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">DEEP LEARNING REGRESSION // TENSORFLOW &amp; KERAS</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Healthcare Cost Prediction using Deep Learning</text>
+
+  <!-- Big Metric Cards -->
+  <rect x="110" y="224" width="430" height="190" rx="14" fill="#0E1116" stroke="#34D399" stroke-opacity="0.48"/>
+  <text x="146" y="270" fill="#34D399" font-family="monospace" font-size="16">ACHIEVED TEST MAE</text>
+  <text x="146" y="340" fill="#F4F1EA" font-family="sans-serif" font-size="56" font-weight="700">$1,351.94</text>
+  <text x="146" y="384" fill="#9CA3AF" font-family="monospace" font-size="15">61.4% below target error ceiling</text>
+
+  <rect x="585" y="224" width="430" height="190" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.4"/>
+  <text x="621" y="270" fill="#D4AF37" font-family="monospace" font-size="16">BENCHMARK TARGET</text>
+  <text x="621" y="340" fill="#F4F1EA" font-family="sans-serif" font-size="56" font-weight="700">&lt; $3,500</text>
+  <text x="621" y="384" fill="#9CA3AF" font-family="monospace" font-size="15">Passed with $2,148.06 margin</text>
+
+  <rect x="1060" y="224" width="430" height="190" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.16"/>
+  <text x="1096" y="270" fill="#D4AF37" font-family="monospace" font-size="16">MODEL STACK</text>
+  <text x="1096" y="330" fill="#F4F1EA" font-family="monospace" font-size="24">TensorFlow + Keras</text>
+  <text x="1096" y="376" fill="#9CA3AF" font-family="monospace" font-size="16">Pandas · NumPy · Normalization</text>
+
+  <!-- Loss Curve Visualization -->
+  <rect x="110" y="454" width="840" height="430" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="148" y="502" fill="#D4AF37" font-family="monospace" font-size="18">TRAINING &amp; VALIDATION MAE CONVERGENCE</text>
+  <line x1="170" y1="810" x2="900" y2="810" stroke="#F4F1EA" stroke-opacity="0.2"/>
+  <line x1="170" y1="540" x2="170" y2="810" stroke="#F4F1EA" stroke-opacity="0.2"/>
+  <line x1="170" y1="640" x2="900" y2="640" stroke="#D4AF37" stroke-opacity="0.45" stroke-dasharray="8 6"/>
+  <text x="690" y="628" fill="#D4AF37" font-family="monospace" font-size="14">Target Threshold: $3,500 MAE</text>
+  <path d="M 180 560 C 260 660, 380 735, 520 760 C 660 778, 780 784, 890 786" stroke="#34D399" stroke-width="3.5" fill="none"/>
+  <path d="M 180 578 C 270 672, 390 742, 530 766 C 670 781, 790 788, 890 790" stroke="#D4AF37" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <text x="720" y="772" fill="#34D399" font-family="monospace" font-size="15">Val MAE: $1,351.94</text>
+
+  <!-- Feature Engineering Panel -->
+  <rect x="990" y="454" width="500" height="430" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.32"/>
+  <text x="1026" y="502" fill="#D4AF37" font-family="monospace" font-size="18">FEATURE PIPELINE &amp; MLP</text>
+  <g font-family="monospace" font-size="16">
+    <text x="1026" y="558" fill="#F4F1EA">• Categorical One-Hot Encoding</text>
+    <text x="1026" y="596" fill="#9CA3AF">  (sex, smoker, region)</text>
+    <text x="1026" y="646" fill="#F4F1EA">• Keras Normalization Layer</text>
+    <text x="1026" y="684" fill="#9CA3AF">  (age, BMI, children)</text>
+    <text x="1026" y="734" fill="#34D399">• Dense(128, ReLU) → Dense(64)</text>
+    <text x="1026" y="772" fill="#34D399">• Dense(1, Linear) + Adam Opt</text>
+    <text x="1026" y="824" fill="#D4AF37">• Out-of-sample regression tested</text>
+  </g>
+</svg>

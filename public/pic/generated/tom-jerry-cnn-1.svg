@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">COMPUTER VISION // CNN FRAME CLASSIFICATION</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Tom &amp; Jerry Image / Frame Prediction Model</text>
+
+  <!-- Simulated Cartoon Frame Detection Canvas -->
+  <rect x="110" y="230" width="820" height="500" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.4"/>
+  <text x="144" y="274" fill="#9CA3AF" font-family="monospace" font-size="15">FRAME INPUT: 224 × 224 × 3 RGB TENSOR</text>
+
+  <!-- Stylized Detection Boxes -->
+  <rect x="200" y="330" width="270" height="310" rx="10" fill="#181C24" stroke="#D4AF37" stroke-width="2.5"/>
+  <rect x="200" y="298" width="185" height="32" rx="6" fill="#D4AF37"/>
+  <text x="214" y="320" fill="#0B0D10" font-family="monospace" font-size="15" font-weight="700">TOM · 97.4%</text>
+  <text x="242" y="495" fill="#D4AF37" font-family="monospace" font-size="18">Character Region A</text>
+
+  <rect x="550" y="430" width="250" height="210" rx="10" fill="#181C24" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="550" y="398" width="195" height="32" rx="6" fill="#34D399"/>
+  <text x="564" y="420" fill="#0B0D10" font-family="monospace" font-size="15" font-weight="700">JERRY · 95.8%</text>
+  <text x="582" y="542" fill="#34D399" font-family="monospace" font-size="18">Character Region B</text>
+
+  <text x="144" y="698" fill="#34D399" font-family="monospace" font-size="16">Scene Prediction: Both Characters Active (Tom + Jerry)</text>
+
+  <!-- CNN Layer Stack -->
+  <rect x="970" y="230" width="520" height="650" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="1008" y="280" fill="#D4AF37" font-family="monospace" font-size="18">DEEP CNN FEATURE HIERARCHY</text>
+
+  <g font-family="monospace" font-size="16">
+    <rect x="1008" y="314" width="444" height="72" rx="10" fill="#181C24" stroke="#F4F1EA" stroke-opacity="0.16"/>
+    <text x="1034" y="348" fill="#F4F1EA">Data Augmentation + Rescaling</text>
+    <text x="1034" y="372" fill="#9CA3AF" font-size="13">Flips · Rotation · Contrast Normalization</text>
+
+    <rect x="1008" y="406" width="444" height="72" rx="10" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.38"/>
+    <text x="1034" y="440" fill="#D4AF37">Conv2D Blocks + BatchNorm</text>
+    <text x="1034" y="464" fill="#9CA3AF" font-size="13">Spatial Edge, Color &amp; Silhouette Maps</text>
+
+    <rect x="1008" y="498" width="444" height="72" rx="10" fill="#181C24" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="1034" y="532" fill="#34D399">MaxPooling2D + Dropout</text>
+    <text x="1034" y="556" fill="#9CA3AF" font-size="13">Translation Invariance &amp; Regularization</text>
+
+    <rect x="1008" y="590" width="444" height="72" rx="10" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.38"/>
+    <text x="1034" y="624" fill="#F4F1EA">Flatten → Dense Classification</text>
+    <text x="1034" y="648" fill="#9CA3AF" font-size="13">Multi-Class Softmax Output Layer</text>
+
+    <rect x="1008" y="688" width="444" height="156" rx="10" fill="#13161C" stroke="#34D399" stroke-opacity="0.32"/>
+    <text x="1034" y="728" fill="#34D399">PREDICTION CLASSES</text>
+    <text x="1034" y="764" fill="#F4F1EA">• Tom Only        • Jerry Only</text>
+    <text x="1034" y="798" fill="#F4F1EA">• Both (Tom+Jerry) • Scene / Neither</text>
+    <text x="1034" y="828" fill="#9CA3AF" font-size="13">TensorFlow · Keras · Computer Vision</text>
+  </g>
+
+  <!-- Bottom Left Info Strip -->
+  <rect x="110" y="758" width="820" height="122" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="146" y="806" fill="#D4AF37" font-family="monospace" font-size="17">MULTI FRAME VIDEO DATASET PIPELINE</text>
+  <text x="146" y="846" fill="#9CA3AF" font-family="monospace" font-size="15">Trained across extracted cartoon frames to recognize character presence &amp; scenes</text>
+</svg>

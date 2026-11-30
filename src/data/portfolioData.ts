@@ -4,7 +4,7 @@ export interface ProjectSlide {
   tag?: string;
 }
 
-export type ProjectCategory = 'AI & ML' | 'Full-Stack' | 'Systems & Hardware';
+export type ProjectCategory = 'AI & ML' | 'AI / ML Models' | 'Full-Stack' | 'Systems & Hardware';
 
 export interface Project {
   slug: string;
@@ -41,7 +41,13 @@ export const PROFILE = {
   github: 'https://github.com/Kethmika2004',
   linkedin: 'https://www.linkedin.com/in/yasandu-kethmika-88a428337/',
   heroPortrait: '/pic/hero-portrait.png',
-  focusAreas: ['AI Engineering', 'Full-Stack Systems', 'ML & MLOps', 'OS & Systems'],
+  focusAreas: [
+    'AI Engineering',
+    'Full Stack Systems',
+    'ML & MLOps',
+    'Quantum Computing / QML',
+    'OS & Systems',
+  ],
 };
 
 export const PROJECTS: Project[] = [
@@ -102,7 +108,7 @@ export const PROJECTS: Project[] = [
         tag: 'Analytics',
       },
     ],
-    githubUrl: 'https://github.com/Kethmika2004',
+    githubUrl: 'https://github.com/KandyPackGroup20',
   },
   {
     slug: 'chronomed',
@@ -128,11 +134,16 @@ export const PROJECTS: Project[] = [
       { label: 'Core Runtime', value: 'Java 21' },
       { label: 'ML Service', value: 'Wait-Time AI' },
     ],
-    coverImage: '/pic/chronomed/chronomed-intro.jpeg',
+    coverImage: '/pic/chronomed/chronomed-cover.png',
     slides: [
       {
+        src: '/pic/chronomed/chronomed-cover.png',
+        caption: 'ChronoMed 2.1.1 main showcase — clinical channeling interface with live doctor availability and AI wait-time guidance.',
+        tag: 'Main Preview',
+      },
+      {
         src: '/pic/chronomed/chronomed-intro.jpeg',
-        caption: 'ChronoMed 2.1.1 landing experience — connecting patients, physicians, and hospitals.',
+        caption: 'ChronoMed 2.1.1 platform introduction — connecting patients, physicians, and hospitals.',
         tag: 'Platform Intro',
       },
       {
@@ -220,7 +231,7 @@ export const PROJECTS: Project[] = [
         tag: 'SaaS Architecture',
       },
     ],
-    githubUrl: 'https://github.com/Kethmika2004/AI_SaaS_kit',
+    githubUrl: 'https://github.com/Kethmika2004/Kemi-AI',
   },
   {
     slug: 'symptom-triage-bot',

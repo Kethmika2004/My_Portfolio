@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">DEEP LEARNING NLP // TENSORFLOW &amp; KERAS</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Neural Network SMS Spam Classifier (1D CNN Architecture)</text>
+  <circle cx="1445" cy="108" r="7" fill="#34D399"/>
+  <text x="1310" y="114" fill="#34D399" font-family="monospace" font-size="16">NLP PIPELINE</text>
+
+  <!-- Pipeline Flow -->
+  <g font-family="monospace">
+    <rect x="110" y="230" width="240" height="130" rx="12" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.16"/>
+    <text x="136" y="275" fill="#D4AF37" font-size="17">1. TOKENIZE</text>
+    <text x="136" y="310" fill="#9CA3AF" font-size="14">TextVectorization</text>
+    <text x="136" y="335" fill="#9CA3AF" font-size="14">Pad Sequences</text>
+
+    <rect x="395" y="230" width="240" height="130" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.4"/>
+    <text x="421" y="275" fill="#D4AF37" font-size="17">2. EMBEDDING</text>
+    <text x="421" y="310" fill="#F4F1EA" font-size="14">Dense Semantic</text>
+    <text x="421" y="335" fill="#9CA3AF" font-size="14">Vector Space</text>
+
+    <rect x="680" y="230" width="250" height="130" rx="12" fill="#0E1116" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="706" y="275" fill="#34D399" font-size="17">3. CONV1D + POOL</text>
+    <text x="706" y="310" fill="#F4F1EA" font-size="14">N-gram Filters</text>
+    <text x="706" y="335" fill="#9CA3AF" font-size="14">GlobalMaxPool1D</text>
+
+    <rect x="975" y="230" width="230" height="130" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.4"/>
+    <text x="1001" y="275" fill="#D4AF37" font-size="17">4. DENSE + DROP</text>
+    <text x="1001" y="310" fill="#F4F1EA" font-size="14">ReLU + Dropout</text>
+    <text x="1001" y="335" fill="#9CA3AF" font-size="14">Regularized Head</text>
+
+    <rect x="1250" y="230" width="240" height="130" rx="12" fill="#181C24" stroke="#34D399" stroke-opacity="0.55"/>
+    <text x="1276" y="275" fill="#34D399" font-size="17">5. SIGMOID</text>
+    <text x="1276" y="310" fill="#F4F1EA" font-size="14">P(Spam | SMS)</text>
+    <text x="1276" y="335" fill="#D4AF37" font-size="14">Ham vs Spam</text>
+  </g>
+  <line x1="350" y1="295" x2="395" y2="295" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="635" y1="295" x2="680" y2="295" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="930" y1="295" x2="975" y2="295" stroke="#34D399" stroke-width="2"/>
+  <line x1="1205" y1="295" x2="1250" y2="295" stroke="#34D399" stroke-width="2"/>
+
+  <!-- Confusion Matrix -->
+  <rect x="110" y="420" width="660" height="460" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="148" y="470" fill="#D4AF37" font-family="monospace" font-size="18">CONFUSION MATRIX EVALUATION</text>
+  <rect x="160" y="510" width="265" height="150" rx="10" fill="#181C24" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="190" y="562" fill="#34D399" font-family="monospace" font-size="16">TRUE NEGATIVE (HAM)</text>
+  <text x="190" y="618" fill="#F4F1EA" font-family="sans-serif" font-size="40" font-weight="700">High Precision</text>
+
+  <rect x="455" y="510" width="265" height="150" rx="10" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.12"/>
+  <text x="485" y="562" fill="#9CA3AF" font-family="monospace" font-size="16">FALSE POSITIVE</text>
+  <text x="485" y="618" fill="#9CA3AF" font-family="sans-serif" font-size="36" font-weight="600">Minimized</text>
+
+  <rect x="160" y="690" width="265" height="150" rx="10" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.12"/>
+  <text x="190" y="742" fill="#9CA3AF" font-family="monospace" font-size="16">FALSE NEGATIVE</text>
+  <text x="190" y="798" fill="#9CA3AF" font-family="sans-serif" font-size="36" font-weight="600">Minimized</text>
+
+  <rect x="455" y="690" width="265" height="150" rx="10" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.5"/>
+  <text x="485" y="742" fill="#D4AF37" font-family="monospace" font-size="16">TRUE POSITIVE (SPAM)</text>
+  <text x="485" y="798" fill="#F4F1EA" font-family="sans-serif" font-size="40" font-weight="700">Strong Recall</text>
+
+  <!-- Sample Inference -->
+  <rect x="820" y="420" width="670" height="460" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="858" y="470" fill="#D4AF37" font-family="monospace" font-size="18">INFERENCE DIAGNOSTICS</text>
+  <rect x="858" y="510" width="594" height="140" rx="10" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="886" y="552" fill="#F4F1EA" font-family="monospace" font-size="16">"URGENT! You won a £1,000 prize! Call now..."</text>
+  <text x="886" y="592" fill="#D4AF37" font-family="monospace" font-size="17">Prediction: SPAM   |   Confidence: 0.994</text>
+  <text x="886" y="624" fill="#9CA3AF" font-family="monospace" font-size="14">Triggered n-grams: "URGENT", "won", "prize", "Call now"</text>
+
+  <rect x="858" y="680" width="594" height="140" rx="10" fill="#13161C" stroke="#34D399" stroke-opacity="0.35"/>
+  <text x="886" y="722" fill="#F4F1EA" font-family="monospace" font-size="16">"Hey, are we still meeting at UoM library at 4?"</text>
+  <text x="886" y="762" fill="#34D399" font-family="monospace" font-size="17">Prediction: HAM    |   Confidence: 0.998</text>
+  <text x="886" y="794" fill="#9CA3AF" font-family="monospace" font-size="14">Evaluated with Precision, Recall, F1 &amp; ROC AUC</text>
+</svg>

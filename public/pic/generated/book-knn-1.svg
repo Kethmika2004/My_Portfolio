@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">COLLABORATIVE FILTERING // SCIKIT LEARN &amp; KNN</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Book Recommendation Engine using Cosine Similarity KNN</text>
+
+  <!-- Cosine Vector Space Diagram -->
+  <rect x="110" y="230" width="680" height="650" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.38"/>
+  <text x="148" y="280" fill="#D4AF37" font-family="monospace" font-size="18">HIGH DIMENSIONAL COSINE NEIGHBORHOOD</text>
+  <circle cx="450" cy="560" r="210" stroke="#F4F1EA" stroke-opacity="0.08" stroke-dasharray="5 6"/>
+  <circle cx="450" cy="560" r="130" stroke="#D4AF37" stroke-opacity="0.28" stroke-dasharray="4 5"/>
+  <line x1="450" y1="560" x2="310" y2="450" stroke="#34D399" stroke-width="2"/>
+  <line x1="450" y1="560" x2="590" y2="470" stroke="#34D399" stroke-width="2"/>
+  <line x1="450" y1="560" x2="555" y2="670" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="450" y1="560" x2="340" y2="665" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="450" y1="560" x2="460" y2="390" stroke="#34D399" stroke-width="2"/>
+
+  <circle cx="450" cy="560" r="18" fill="#D4AF37"/>
+  <text x="412" y="608" fill="#F4F1EA" font-family="monospace" font-size="15">Query Book</text>
+  <circle cx="310" cy="450" r="10" fill="#34D399"/>
+  <circle cx="590" cy="470" r="10" fill="#34D399"/>
+  <circle cx="460" cy="390" r="10" fill="#34D399"/>
+  <circle cx="555" cy="670" r="10" fill="#D4AF37"/>
+  <circle cx="340" cy="665" r="10" fill="#D4AF37"/>
+
+  <text x="148" y="836" fill="#9CA3AF" font-family="monospace" font-size="16">sim(u, v) = (u · v) / (‖u‖ · ‖v‖)   |   CSR Sparse Matrix</text>
+
+  <!-- Right Panel: Dataset & Top-K Output -->
+  <rect x="830" y="230" width="660" height="260" rx="14" fill="#0E1116" stroke="#34D399" stroke-opacity="0.38"/>
+  <text x="868" y="280" fill="#34D399" font-family="monospace" font-size="18">BOOK CROSSINGS DATASET SCALE</text>
+  <text x="868" y="346" fill="#F4F1EA" font-family="sans-serif" font-size="48" font-weight="700">1.1M+ Ratings</text>
+  <text x="868" y="396" fill="#9CA3AF" font-family="monospace" font-size="16">• Filtered active readers (&gt;= 200 ratings)</text>
+  <text x="868" y="432" fill="#9CA3AF" font-family="monospace" font-size="16">• Filtered popular titles (&gt;= 100 ratings)</text>
+
+  <rect x="830" y="524" width="660" height="356" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="868" y="574" fill="#D4AF37" font-family="monospace" font-size="18">TOP K NEAREST RECOMMENDATIONS</text>
+  <g font-family="monospace" font-size="16">
+    <text x="868" y="624" fill="#34D399">get_recommends("Where the Heart Is")</text>
+    <text x="868" y="672" fill="#F4F1EA">1. The Lovely Bones             dist: 0.72</text>
+    <text x="868" y="714" fill="#F4F1EA">2. I Know This Much Is True     dist: 0.77</text>
+    <text x="868" y="756" fill="#F4F1EA">3. The Surgeon                  dist: 0.77</text>
+    <text x="868" y="798" fill="#F4F1EA">4. The Weight of Water          dist: 0.77</text>
+    <text x="868" y="840" fill="#9CA3AF">5. I'll Be Seeing You           dist: 0.80</text>
+  </g>
+</svg>
