@@ -40,7 +40,7 @@ export const HomePage: React.FC = () => {
               <div className="inline-flex flex-wrap items-center gap-2.5 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-4 py-1.5 backdrop-blur-md">
                 <Award className="h-4 w-4 text-[#D4AF37]" />
                 <span className="font-mono text-xs font-medium tracking-wide text-[#E6C86E]">
-                  IYMC Ambassador — Sri Lanka
+                  IYMC Ambassador, Sri Lanka
                 </span>
                 <span className="hidden h-1 w-1 rounded-full bg-[#D4AF37]/60 sm:inline-block" />
                 <span className="hidden font-mono text-xs text-[#9CA3AF] sm:inline">
@@ -50,8 +50,8 @@ export const HomePage: React.FC = () => {
 
               <h1 className="mt-7 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-[#F4F1EA] sm:text-5xl lg:text-6xl">
                 Yasandu Kethmika
-                <span className="mt-2 block text-2xl font-bold sm:text-3xl lg:text-[2.35rem] gold-text-gradient">
-                  AI Engineering, Full-Stack Systems &amp; ML/MLOps.
+                <span className="mt-2 block text-2xl font-bold sm:text-3xl lg:text-[2.15rem] gold-text-gradient">
+                  AI Engineering, Full Stack Systems, ML/MLOps &amp; Quantum Computing / QML.
                 </span>
               </h1>
 
@@ -60,8 +60,8 @@ export const HomePage: React.FC = () => {
                 <span className="text-[#F4F1EA] font-medium">University of Moratuwa</span>{' '}
                 (GPA 3.60/4.00), <span className="text-[#D4AF37] font-medium">IYMC Sri Lanka Ambassador</span>,
                 and <span className="text-[#F4F1EA] font-medium">Visharad in Eastern Classical Music</span>.
-                I architect production AI pipelines, ACID-hardened full-stack platforms, and
-                x86 OS kernels with mathematical clarity.
+                I architect production AI pipelines, ACID hardened full stack platforms, quantum computing
+                workflows, and x86 OS kernels with mathematical clarity.
               </p>
 
               {/* Focus Area Pills */}
@@ -120,7 +120,7 @@ export const HomePage: React.FC = () => {
             {[
               { label: 'University of Moratuwa', value: 'CSE · GPA 3.60', sub: 'B.Sc. (Hons) Undergraduate' },
               { label: 'International Youth Math Challenge', value: "IYMC '25 Gold", sub: 'National Award & SL Ambassador' },
-              { label: 'Leadership & Impact', value: 'MathSoc President', sub: "Co-Chair SLYMC'26 & IUMC'26" },
+              { label: 'Leadership & Impact', value: 'MathSoc President', sub: "Co Chair SLYMC'26 & IUMC'26" },
               { label: 'Artistry & Discipline', value: 'Visharad Music', sub: '1st Place National Classical' },
             ].map((stat) => (
               <div

@@ -86,7 +86,7 @@ export const HeroPortrait: React.FC = () => {
             handleToggleXray();
           }
         }}
-        aria-label="Interactive hero portrait — hover or activate for X-Ray mathematical blueprint reveal"
+        aria-label="Interactive hero portrait. Hover or activate for XRay mathematical blueprint reveal"
       >
         {/* Studio Obsidian Backplate with Golden Architectural Rings */}
         <div
@@ -118,7 +118,7 @@ export const HeroPortrait: React.FC = () => {
         {/* Yasandu's Real Portrait Photo (cutout PNG anchored cleanly at bottom) */}
         <img
           src={PROFILE.heroPortrait}
-          alt="Yasandu Kethmika — Computer Science & Engineering Undergraduate and IYMC Sri Lanka Ambassador"
+          alt="Yasandu Kethmika, Computer Science & Engineering Undergraduate and IYMC Sri Lanka Ambassador"
           className="relative z-10 h-full w-full object-contain object-bottom pt-6 transition-transform duration-500 ease-out group-hover:scale-[1.025]"
           style={{
             filter: xrayActive
@@ -180,25 +180,25 @@ export const HeroPortrait: React.FC = () => {
 
             {/* Mathematical & kernel telemetry text */}
             <text x="26" y="72" fill="#D4AF37" fontFamily="JetBrains Mono, monospace" fontSize="10.5">
-              F(ω) = ∫ f(t)·e^(-iωt) dt
+              F(ω) = ∫ f(t)·e^(iωt) dt
             </text>
             <text x="26" y="92" fill="#34D399" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
               PHI = 1.6180339887
             </text>
             <text x="234" y="72" fill="#F4F1EA" fillOpacity="0.82" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
-              UOM // CSE-24
+              UOM // CSE 24
             </text>
             <text x="26" y="346" fill="#34D399" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
               sys_exec("ai_ml_stack");
             </text>
             <text x="26" y="366" fill="#D4AF37" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
-              esp: 0xBFFFFF00 | RING-0
+              esp: 0xBFFFFF00 | RING 0
             </text>
             <text x="220" y="346" fill="#F4F1EA" fillOpacity="0.75" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
               RAGA: YAMAN 440Hz
             </text>
             <text x="220" y="366" fill="#D4AF37" fontFamily="JetBrains Mono, monospace" fontSize="9.5">
-              IYMC-LK :: AMBASSADOR
+              IYMC LK :: AMBASSADOR
             </text>
           </svg>
 
@@ -226,7 +226,7 @@ export const HeroPortrait: React.FC = () => {
           <div className="flex items-center gap-2 rounded-full border border-[#F4F1EA]/12 bg-[#0B0D10]/75 px-3 py-1 backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-[#34D399] animate-pulse" />
             <span className="font-mono text-[10px] tracking-wider text-[#F4F1EA]">
-              X-RAY BLUEPRINT
+              XRAY BLUEPRINT
             </span>
           </div>
           <span

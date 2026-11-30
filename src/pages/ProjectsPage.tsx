@@ -1,12 +1,13 @@
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Layers, Search } from 'lucide-react';
+import { ArrowUpRight, Github, Layers, Search } from 'lucide-react';
 import { PROJECTS, ProjectCategory } from '../data/portfolioData';
 
 const CATEGORIES: ('All' | ProjectCategory)[] = [
   'All',
   'AI & ML',
+  'AI / ML Models',
   'Full-Stack',
   'Systems & Hardware',
 ];
@@ -111,11 +112,9 @@ export const ProjectsPage: React.FC = () => {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.35, delay: idx * 0.04 }}
+              className="obsidian-card obsidian-card-hover group flex h-full flex-col overflow-hidden rounded-2xl"
             >
-              <Link
-                to={`/projects/${project.slug}`}
-                className="obsidian-card obsidian-card-hover group flex h-full flex-col overflow-hidden rounded-2xl"
-              >
+              <Link to={`/projects/${project.slug}`} className="block">
                 <div className="relative aspect-[16/10] overflow-hidden bg-[#090B0E]">
                   <img
                     src={project.coverImage}
@@ -134,27 +133,33 @@ export const ProjectsPage: React.FC = () => {
                     {project.slides.length} {project.slides.length === 1 ? 'Slide' : 'Slides'}
                   </span>
                 </div>
+              </Link>
 
-                <div className="flex flex-1 flex-col justify-between p-5">
-                  <div>
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <p className="font-mono text-[11px] text-[#D4AF37]/90">{project.year}</p>
-                        <h2 className="mt-0.5 font-heading text-xl font-bold text-[#F4F1EA] group-hover:text-[#D4AF37] transition-colors">
-                          {project.title}
-                        </h2>
-                      </div>
-                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#F4F1EA]/12 bg-[#0B0D10] text-[#9CA3AF] transition-all group-hover:border-[#D4AF37] group-hover:text-[#D4AF37]">
-                        <ArrowUpRight className="h-4 w-4" />
-                      </span>
-                    </div>
-
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#9CA3AF]">
-                      {project.summary}
-                    </p>
+              <div className="flex flex-1 flex-col justify-between p-5">
+                <div>
+                  <div className="flex items-start justify-between gap-2">
+                    <Link to={`/projects/${project.slug}`} className="block">
+                      <p className="font-mono text-[11px] text-[#D4AF37]/90">{project.year}</p>
+                      <h2 className="mt-0.5 font-heading text-xl font-bold text-[#F4F1EA] group-hover:text-[#D4AF37] transition-colors">
+                        {project.title}
+                      </h2>
+                    </Link>
+                    <Link
+                      to={`/projects/${project.slug}`}
+                      aria-label={`Open ${project.title} case study`}
+                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#F4F1EA]/12 bg-[#0B0D10] text-[#9CA3AF] transition-all group-hover:border-[#D4AF37] group-hover:text-[#D4AF37]"
+                    >
+                      <ArrowUpRight className="h-4 w-4" />
+                    </Link>
                   </div>
 
-                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[#F4F1EA]/[0.06] pt-4">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#9CA3AF]">
+                    {project.summary}
+                  </p>
+                </div>
+
+                <div className="mt-5 space-y-4 border-t border-[#F4F1EA]/[0.06] pt-4">
+                  <div className="flex flex-wrap gap-1.5">
                     {project.techStack.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
@@ -169,8 +174,26 @@ export const ProjectsPage: React.FC = () => {
                       </span>
                     )}
                   </div>
+
+                  <div className="flex items-center justify-between gap-2 pt-1">
+                    <Link
+                      to={`/projects/${project.slug}`}
+                      className="font-mono text-xs text-[#D4AF37] hover:underline"
+                    >
+                      View Case Study →
+                    </Link>
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#F4F1EA]/12 bg-[#0B0D10] px-2.5 py-1 font-mono text-[11px] text-[#F4F1EA]/90 transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37]"
+                    >
+                      <Github className="h-3.5 w-3.5" />
+                      GitHub
+                    </a>
+                  </div>
                 </div>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </div>

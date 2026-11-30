@@ -26,7 +26,7 @@ export const ProjectDetailPage: React.FC = () => {
           We couldn’t locate that project.
         </h1>
         <p className="mt-3 text-sm text-[#9CA3AF]">
-          Explore all 10 engineering builds in the portfolio archive.
+          Explore all {PROJECTS.length} engineering builds in the portfolio archive.
         </p>
         <Link
           to="/projects"
@@ -81,7 +81,7 @@ export const ProjectDetailPage: React.FC = () => {
           <a
             href={project.githubUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl border border-[#F4F1EA]/15 bg-[#13161C] px-5 py-3 font-heading text-sm font-medium text-[#F4F1EA] transition-all hover:border-[#D4AF37] hover:text-[#D4AF37]"
           >
             <Github className="h-4 w-4" />
@@ -92,7 +92,7 @@ export const ProjectDetailPage: React.FC = () => {
             <a
               href={project.liveDemoUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-[#D4AF37] px-5 py-3 font-heading text-sm font-semibold text-[#0B0D10] transition-all hover:bg-[#E6C86E]"
             >
               Live Demo
@@ -176,7 +176,7 @@ export const ProjectDetailPage: React.FC = () => {
               <a
                 href={project.githubUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="flex items-center justify-between rounded-xl border border-[#F4F1EA]/10 bg-[#0B0D10] px-4 py-3 text-sm text-[#F4F1EA] transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37]"
               >
                 <span className="flex items-center gap-2">
@@ -189,7 +189,7 @@ export const ProjectDetailPage: React.FC = () => {
                 <a
                   href={project.liveDemoUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="flex items-center justify-between rounded-xl border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-4 py-3 text-sm font-medium text-[#D4AF37] transition-colors hover:bg-[#D4AF37]/20"
                 >
                   <span>Production Live Demo</span>

@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Layers } from 'lucide-react';
-import { Project } from '../data/portfolioData';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Github, Layers } from 'lucide-react';
+import { PROJECTS, Project } from '../data/portfolioData';
 
 interface FeaturedSliderProps {
   projects: Project[];
@@ -111,18 +111,37 @@ export const FeaturedSlider: React.FC<FeaturedSliderProps> = ({ projects }) => {
                     {current.summary}
                   </p>
 
-                  <div className="mt-5 flex flex-wrap gap-2">
-                    {current.techStack.map((tech) => (
-                      <span
-                        key={tech}
-                        className="rounded-md border border-[#F4F1EA]/10 bg-[#0B0D10] px-2.5 py-1 font-mono text-[11px] text-[#F4F1EA]/90"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                  <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex flex-wrap gap-2">
+                      {current.techStack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="rounded-md border border-[#F4F1EA]/10 bg-[#0B0D10] px-2.5 py-1 font-mono text-[11px] text-[#F4F1EA]/90"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </Link>
+              <div className="flex items-center justify-between border-t border-[#F4F1EA]/[0.06] bg-[#0E1116]/70 px-6 py-3 sm:px-7">
+                <Link
+                  to={`/projects/${current.slug}`}
+                  className="inline-flex items-center gap-1.5 font-mono text-xs text-[#D4AF37] hover:underline"
+                >
+                  Open Case Study &amp; Slide Deck →
+                </Link>
+                <a
+                  href={current.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#F4F1EA]/12 bg-[#13161C] px-3 py-1.5 font-mono text-xs text-[#F4F1EA] transition-colors hover:border-[#D4AF37]/50 hover:text-[#D4AF37]"
+                >
+                  <Github className="h-3.5 w-3.5" />
+                  GitHub Repo
+                </a>
+              </div>
             </motion.div>
           </AnimatePresence>
         </div>
@@ -175,7 +194,7 @@ export const FeaturedSlider: React.FC<FeaturedSliderProps> = ({ projects }) => {
                   to="/projects"
                   className="font-mono text-xs text-[#D4AF37] hover:underline"
                 >
-                  All 10 Projects →
+                  All {PROJECTS.length} Projects →
                 </Link>
               </div>
             </div>

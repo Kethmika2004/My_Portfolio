@@ -71,7 +71,39 @@ function buildConciergeReply(query: string): {
     };
   }
 
-  if (q.includes('quantum') || q.includes('qiskit') || q.includes('ibm')) {
+  if (q.includes('spam') || q.includes('sms')) {
+    return {
+      text: '**Neural Network SMS Spam Classifier** (2026) is a TensorFlow/Keras 1D CNN NLP pipeline classifying SMS messages as spam or legitimate, evaluated with precision, recall, and confusion matrices.',
+      actions: [{ label: 'Open SMS Spam Classifier', to: '/projects/sms-spam-classifier' }],
+      autoNavigateTo: q.includes('open') ? '/projects/sms-spam-classifier' : undefined,
+    };
+  }
+
+  if (q.includes('healthcare') || q.includes('cost') || q.includes('mae') || q.includes('regression')) {
+    return {
+      text: '**Healthcare Cost Prediction using Deep Learning** (2025) is a TensorFlow/Keras neural regression model achieving a test MAE of **$1,351.94** against a $3,500 target requirement.',
+      actions: [{ label: 'Open Healthcare Cost Model', to: '/projects/healthcare-cost-prediction' }],
+      autoNavigateTo: q.includes('open') ? '/projects/healthcare-cost-prediction' : undefined,
+    };
+  }
+
+  if (q.includes('book') || q.includes('knn') || q.includes('recommend')) {
+    return {
+      text: '**Book Recommendation Engine using KNN** (2025) uses Scikit-Learn cosine similarity over **1.1M ratings** from the Book Crossings dataset.',
+      actions: [{ label: 'Open Book Recommender', to: '/projects/book-recommendation-knn' }],
+      autoNavigateTo: q.includes('open') ? '/projects/book-recommendation-knn' : undefined,
+    };
+  }
+
+  if (q.includes('tom') || q.includes('jerry') || q.includes('cartoon') || q.includes('vision') || q.includes('frame')) {
+    return {
+      text: '**Tom & Jerry Image / Frame Prediction Model** (2025/2026) is a TensorFlow/Keras CNN computer vision model trained to detect and predict Tom and Jerry characters and scenes from cartoon frames.',
+      actions: [{ label: 'Open Tom & Jerry CNN', to: '/projects/tom-jerry-frame-prediction' }],
+      autoNavigateTo: q.includes('open') ? '/projects/tom-jerry-frame-prediction' : undefined,
+    };
+  }
+
+  if (q.includes('quantum') || q.includes('qiskit') || q.includes('ibm') || q.includes('qml')) {
     return {
       text: 'In **Quantum Computing Lab**, Yasandu runs real Qiskit & QML experiments on live IBM Quantum superconducting backends (`ibm_fez`, `ibm_marrakesh`, `ibm_kingston`).',
       actions: [{ label: 'Open Quantum Lab', to: '/projects/quantum-computing-lab' }],
@@ -89,13 +121,13 @@ function buildConciergeReply(query: string): {
     };
   }
 
-  if (q.includes('hire') || q.includes('ai') || q.includes('ml') || q.includes('why')) {
+  if (q.includes('hire') || q.includes('ai') || q.includes('ml') || q.includes('deep learning') || q.includes('why')) {
     return {
-      text: 'Yasandu pairs strong mathematical foundations (UoM CSE 3.60 GPA, IYMC ’25 National Award & Gold Honour) with real production AI/ML shipping: **KemiAI** (multimodal Claude SaaS), **Symptom Triage Bot** (safety-first Random Forest + LLM), **ChronoMed 2.1.1** (FastAPI ML wait-time service), and real IBM Quantum QPU experiments.',
+      text: 'Yasandu pairs strong mathematical foundations (UoM CSE 3.60 GPA, IYMC ’25 National Award & Gold Honour) with deep AI/ML breadth: **KemiAI** (multimodal Claude SaaS), **Symptom Triage Bot** (Random Forest + LLM safety layer), **Quantum Computing Lab** (IBM QPUs), plus dedicated ML/DL models including **Healthcare Cost Prediction** ($1,351.94 MAE), **SMS Spam CNN**, **1.1M-rating Book KNN**, and **Tom & Jerry Vision CNN**.',
       actions: [
         { label: 'Explore KemiAI', to: '/projects/kemiai' },
-        { label: 'Symptom Triage Bot', to: '/projects/symptom-triage-bot' },
-        { label: 'Full Credentials', to: '/about' },
+        { label: 'Healthcare DL ($1,351 MAE)', to: '/projects/healthcare-cost-prediction' },
+        { label: 'All Projects', to: '/projects' },
       ],
     };
   }
@@ -119,8 +151,8 @@ function buildConciergeReply(query: string): {
 
   if (q.includes('project') || q.includes('all')) {
     return {
-      text: `Yasandu has ${PROJECTS.length} featured engineering builds across AI/ML, Full-Stack Systems, and OS/FPGA Hardware—each with its own interactive screenshot slide deck.`,
-      actions: [{ label: 'Browse All 10 Projects', to: '/projects' }],
+      text: `Yasandu has ${PROJECTS.length} engineering builds across AI/ML, AI / ML Models, Full-Stack Systems, and OS/FPGA Hardware—each with its own dedicated case study, interactive slide deck, and direct GitHub repo link.`,
+      actions: [{ label: `Browse All ${PROJECTS.length} Projects`, to: '/projects' }],
     };
   }
 

@@ -191,7 +191,8 @@ export const AboutPage: React.FC = () => {
             Inspect the engineering behind these credentials.
           </h3>
           <p className="mt-1 text-sm text-[#9CA3AF]">
-            Browse all 10 projects including KandyPack, ChronoMed 2.1.1, KemiAI, and PintOS Kernel.
+            Browse all 14 projects including KandyPack, ChronoMed 2.1.1, KemiAI, PintOS Kernel, and
+            Deep Learning models.
           </p>
         </div>
         <Link

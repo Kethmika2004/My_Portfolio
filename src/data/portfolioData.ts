@@ -275,7 +275,7 @@ export const PROJECTS: Project[] = [
         tag: 'Triage Output',
       },
     ],
-    githubUrl: 'https://github.com/Kethmika2004/symptom-triage-bot',
+    githubUrl: 'https://github.com/Kethmika2004/Symptom-Triage-bot',
   },
   {
     slug: 'slymc-26',
@@ -451,7 +451,7 @@ export const PROJECTS: Project[] = [
         tag: 'Desktop Config',
       },
     ],
-    githubUrl: 'https://github.com/Kethmika2004/cyber_neon_desktop',
+    githubUrl: 'https://github.com/Kethmika2004/Cyber-Neon-Desktop',
   },
   {
     slug: 'integral-math-hub',
@@ -486,6 +486,142 @@ export const PROJECTS: Project[] = [
       },
     ],
     githubUrl: 'https://github.com/Kethmika2004/integral-math-hub',
+  },
+  {
+    slug: 'sms-spam-classifier',
+    title: 'Neural Network SMS Spam Classifier',
+    subtitle: '1D CNN Natural Language Processing Model',
+    category: 'AI / ML Models',
+    year: '2026',
+    featured: false,
+    role: 'Deep Learning & NLP Engineer',
+    summary:
+      'CNN based NLP model classifying SMS messages as spam or legitimate, evaluated with precision, recall, and confusion matrices.',
+    overview:
+      'An end-to-end deep learning text classification pipeline built in TensorFlow and Keras to detect spam SMS traffic with high reliability. Messages are preprocessed with learned token vectorization and dense word embeddings before passing through 1D convolutional n-gram filters and global max-pooling layers, rigorously validated via precision, recall, F1 score, and confusion matrix analysis.',
+    techStack: ['Python', 'TensorFlow', 'Keras', 'Scikit Learn', 'NLP'],
+    highlights: [
+      '1D Convolutional Neural Network architecture capturing local spam phrase patterns and n-gram semantics.',
+      'End-to-end Keras TextVectorization and trainable embedding layer for clean raw-text inference.',
+      'Comprehensive Scikit-Learn evaluation pipeline tracking precision, recall, F1 score, and confusion matrices.',
+      'Regularized dense classification head preventing overfitting on imbalanced SMS ham/spam distributions.',
+    ],
+    metrics: [
+      { label: 'Architecture', value: '1D CNN NLP' },
+      { label: 'Framework', value: 'TensorFlow / Keras' },
+      { label: 'Evaluation', value: 'Precision · Recall · CM' },
+    ],
+    coverImage: '/pic/generated/sms-spam-1.svg',
+    slides: [
+      {
+        src: '/pic/generated/sms-spam-1.svg',
+        caption: '1D CNN SMS Spam Classifier pipeline, confusion matrix metrics, and live inference diagnostics.',
+        tag: 'NLP Architecture',
+      },
+    ],
+    githubUrl: 'https://github.com/Kethmika2004/Neural-Network-SMS-Spam-Classifier',
+  },
+  {
+    slug: 'healthcare-cost-prediction',
+    title: 'Healthcare Cost Prediction using Deep Learning',
+    subtitle: 'Neural Regression Model for Medical Expense Forecasting',
+    category: 'AI / ML Models',
+    year: '2025',
+    featured: false,
+    role: 'Machine Learning Engineer',
+    summary:
+      'Deep learning regression model predicting healthcare costs, achieving an MAE of $1,351.94 versus a $3,500 requirement.',
+    overview:
+      'A multi-layer neural network regression pipeline engineered in TensorFlow and Keras to forecast individual annual healthcare expenses from demographic and health risk features. Through careful feature encoding, Keras normalization layers, and hyperparameter tuning, the model achieves a test Mean Absolute Error (MAE) of $1,351.94—outperforming the $3,500 benchmark by more than 61%.',
+    techStack: ['Python', 'TensorFlow', 'Keras', 'Pandas', 'NumPy'],
+    highlights: [
+      'Achieved a test Mean Absolute Error (MAE) of $1,351.94 against a $3,500 target threshold.',
+      'Clean Pandas & NumPy preprocessing with categorical encoding and Keras Normalization layers.',
+      'Tuned multi-layer dense neural network with Adam optimization and validation loss monitoring.',
+      'Visual residual diagnostics verifying low prediction variance across smoker and BMI cost brackets.',
+    ],
+    metrics: [
+      { label: 'Test MAE', value: '$1,351.94' },
+      { label: 'Requirement', value: '< $3,500' },
+      { label: 'Margin Beat', value: '61.4% Better' },
+    ],
+    coverImage: '/pic/generated/healthcare-cost-1.svg',
+    slides: [
+      {
+        src: '/pic/generated/healthcare-cost-1.svg',
+        caption: 'Healthcare Cost Prediction neural regression architecture and $1,351.94 MAE convergence benchmark.',
+        tag: 'Regression Benchmark',
+      },
+    ],
+    githubUrl: 'https://github.com/Kethmika2004/Healthcare-Cost-Prediction-using-Deep-Learning',
+  },
+  {
+    slug: 'book-recommendation-knn',
+    title: 'Book Recommendation Engine using KNN',
+    subtitle: 'Cosine Similarity Collaborative Filtering at Scale',
+    category: 'AI / ML Models',
+    year: '2025',
+    featured: false,
+    role: 'ML & Recommender Systems Developer',
+    summary:
+      'KNN based book recommendation engine using cosine similarity, trained on 1.1M ratings from the Book Crossings dataset.',
+    overview:
+      'An item-based collaborative filtering recommendation system built with Scikit-Learn K-Nearest Neighbors over the 1.1 million-rating Book-Crossings corpus. By filtering statistical sparsity outliers and pivoting reader preferences into a memory-efficient sparse matrix, the engine computes cosine distances to surface highly relevant title recommendations in milliseconds.',
+    techStack: ['Python', 'Scikit Learn', 'Pandas', 'KNN'],
+    highlights: [
+      'Trained on 1.1M user ratings from the Book-Crossings dataset with statistical significance filtering.',
+      'Compressed sparse matrix representation enabling fast memory-efficient KNN neighbor lookups.',
+      'Cosine similarity distance metric identifying closely aligned reading profiles across genres.',
+      'Clean query API returning top-K nearest book recommendations ranked by similarity distance.',
+    ],
+    metrics: [
+      { label: 'Dataset Scale', value: '1.1M Ratings' },
+      { label: 'Algorithm', value: 'Cosine KNN' },
+      { label: 'Corpus', value: 'Book Crossings' },
+    ],
+    coverImage: '/pic/generated/book-knn-1.svg',
+    slides: [
+      {
+        src: '/pic/generated/book-knn-1.svg',
+        caption: 'Cosine similarity KNN neighborhood space trained on 1.1M Book-Crossings ratings.',
+        tag: 'Recommender Model',
+      },
+    ],
+    githubUrl: 'https://github.com/Kethmika2004/Book-Recommendation-Engine',
+  },
+  {
+    slug: 'tom-jerry-frame-prediction',
+    title: 'Tom & Jerry Image / Frame Prediction Model',
+    subtitle: 'Deep Learning Computer Vision Frame Classifier',
+    category: 'AI / ML Models',
+    year: '2025/2026',
+    featured: false,
+    role: 'Computer Vision Engineer',
+    summary:
+      'Deep learning computer vision model trained to detect and predict Tom and Jerry characters and scenes from cartoon frames.',
+    overview:
+      'A convolutional neural network computer vision pipeline built with TensorFlow and Keras to identify character appearances (Tom, Jerry, both, or background scenes) across extracted animation frames. Designed with spatial augmentation, stacked Conv2D/BatchNorm feature extractors, and dropout regularization to handle rapid cartoon motion blur and varied lighting.',
+    techStack: ['Python', 'TensorFlow', 'Keras', 'Computer Vision', 'CNN'],
+    highlights: [
+      'Deep Conv2D + MaxPooling architecture learning character silhouettes, color palettes, and scene cues.',
+      'Image augmentation pipeline improving robustness against motion blur, occlusion, and frame crops.',
+      'Multi-class frame classifier distinguishing Tom, Jerry, dual-character interactions, and scene-only frames.',
+      'End-to-end training, validation accuracy tracking, and single-frame inference pipeline in Keras.',
+    ],
+    metrics: [
+      { label: 'Task', value: 'Frame Prediction' },
+      { label: 'Backbone', value: 'Deep CNN' },
+      { label: 'Domain', value: 'Computer Vision' },
+    ],
+    coverImage: '/pic/generated/tom-jerry-cnn-1.svg',
+    slides: [
+      {
+        src: '/pic/generated/tom-jerry-cnn-1.svg',
+        caption: 'Deep CNN cartoon frame detection pipeline predicting Tom, Jerry, and multi-character scenes.',
+        tag: 'Computer Vision',
+      },
+    ],
+    githubUrl: 'https://github.com/Kethmika2004/Tom-Jerry_Image_Classification',
   },
 ];
 

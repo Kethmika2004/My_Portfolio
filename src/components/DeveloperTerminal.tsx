@@ -77,7 +77,7 @@ export const DeveloperTerminal: React.FC = () => {
         { type: 'output', text: '  help           List all supported commands' },
         { type: 'output', text: '  whoami         Profile, education & core focus' },
         { type: 'output', text: '  skills         AI/ML, Full-Stack & Systems capabilities' },
-        { type: 'output', text: '  projects       Browse all 10 projects (use: open <slug>)' },
+        { type: 'output', text: `  projects       Browse all ${PROJECTS.length} projects (use: open <slug>)` },
         { type: 'output', text: '  iymc           IYMC Sri Lanka Ambassadorship & MathSoc leadership' },
         { type: 'output', text: '  uname -a       Print custom PintOS x86 kernel telemetry' },
         { type: 'output', text: '  contact        Display GitHub, LinkedIn & Email' },
