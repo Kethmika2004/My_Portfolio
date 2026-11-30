@@ -75,8 +75,13 @@ export const PROJECTS: Project[] = [
       { label: 'Consistency', value: 'ACID Strict' },
       { label: 'Transport Modes', value: 'Rail + Road' },
     ],
-    coverImage: '/pic/kandypack/kandypack-1.png',
+    coverImage: '/pic/kandypack/kandypack-cover.png',
     slides: [
+      {
+        src: '/pic/kandypack/kandypack-cover.png',
+        caption: 'KandyPack flagship interface — rail & road supply chain distribution platform.',
+        tag: 'Main Preview',
+      },
       {
         src: '/pic/kandypack/kandypack-1.png',
         caption: 'KandyPack command center — unified multimodal rail & road supply chain overview.',
@@ -134,13 +139,8 @@ export const PROJECTS: Project[] = [
       { label: 'Core Runtime', value: 'Java 21' },
       { label: 'ML Service', value: 'Wait-Time AI' },
     ],
-    coverImage: '/pic/chronomed/chronomed-cover.png',
+    coverImage: '/pic/chronomed/chronomed-intro.jpeg',
     slides: [
-      {
-        src: '/pic/chronomed/chronomed-cover.png',
-        caption: 'ChronoMed 2.1.1 main showcase — clinical channeling interface with live doctor availability and AI wait-time guidance.',
-        tag: 'Main Preview',
-      },
       {
         src: '/pic/chronomed/chronomed-intro.jpeg',
         caption: 'ChronoMed 2.1.1 platform introduction — connecting patients, physicians, and hospitals.',
