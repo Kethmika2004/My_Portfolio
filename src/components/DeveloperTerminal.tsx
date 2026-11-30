@@ -160,7 +160,7 @@ export const DeveloperTerminal: React.FC = () => {
       discoverSecret('terminal-secret');
       out.push(
         { type: 'accent', text: '═══ CLASSIFIED HARMONIC FREQUENCY UNLOCKED ═══' },
-        { type: 'emerald', text: '♪ Raga Yaman × Fourier Transform × PintOS Ring-0 = Harmonic Obsidian' },
+        { type: 'emerald', text: '♪ Raga Gaud Sarang × Fourier Transform × PintOS Ring-0 = Harmonic Obsidian' },
         {
           type: 'output',
           text: 'Fun fact: Whether balancing an x86 kernel semaphore or improvising a classical alaap,',
