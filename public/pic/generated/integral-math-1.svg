@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">INTEGRAL MATH HUB // A/L COMBINED MATHEMATICS</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Gamified Mastery Platform &amp; AI Study Plan Engine</text>
+
+  <rect x="110" y="226" width="440" height="650" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="146" y="276" fill="#D4AF37" font-family="monospace" font-size="18">SYLLABUS MASTERY TREE</text>
+  <g font-family="monospace" font-size="17">
+    <rect x="146" y="308" width="368" height="72" rx="10" fill="#181C24" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="170" y="340" fill="#F4F1EA">Calculus &amp; Integration</text>
+    <text x="170" y="366" fill="#34D399">94% Mastery • 1,420 XP</text>
+
+    <rect x="146" y="400" width="368" height="72" rx="10" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.4"/>
+    <text x="170" y="432" fill="#F4F1EA">Complex Numbers &amp; Argand</text>
+    <text x="170" y="458" fill="#D4AF37">88% Mastery • 1,180 XP</text>
+
+    <rect x="146" y="492" width="368" height="72" rx="10" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.15"/>
+    <text x="170" y="524" fill="#F4F1EA">Differential Equations</text>
+    <text x="170" y="550" fill="#9CA3AF">81% Mastery • 960 XP</text>
+
+    <rect x="146" y="584" width="368" height="72" rx="10" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.15"/>
+    <text x="170" y="616" fill="#F4F1EA">Rigid Body Dynamics</text>
+    <text x="170" y="642" fill="#9CA3AF">76% Mastery • 840 XP</text>
+
+    <rect x="146" y="676" width="368" height="164" rx="10" fill="#0B0D10" stroke="#D4AF37" stroke-opacity="0.28"/>
+    <text x="170" y="716" fill="#D4AF37">AI STUDY PLANNER</text>
+    <text x="170" y="752" fill="#F4F1EA" font-size="15">• Focus: Integration by Parts</text>
+    <text x="170" y="782" fill="#F4F1EA" font-size="15">• Daily Streak: 21 Days 🔥</text>
+    <text x="170" y="812" fill="#34D399" font-size="15">• Predicted Grade: A (Distinction)</text>
+  </g>
+
+  <rect x="590" y="226" width="900" height="400" rx="14" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="630" y="276" fill="#D4AF37" font-family="monospace" font-size="18">INTERACTIVE HARMONIC CURVE &amp; INTEGRAL VISUALIZER</text>
+  <path d="M 640 480 C 730 310, 820 310, 910 480 C 1000 650, 1090 650, 1180 480 C 1270 310, 1360 310, 1440 480" stroke="#D4AF37" stroke-width="3.5" fill="none"/>
+  <path d="M 640 480 C 730 310, 820 310, 910 480 L 910 480 L 640 480 Z" fill="#D4AF37" fill-opacity="0.14"/>
+  <path d="M 910 480 C 1000 650, 1090 650, 1180 480 L 1180 480 L 910 480 Z" fill="#34D399" fill-opacity="0.12"/>
+  <line x1="630" y1="480" x2="1450" y2="480" stroke="#F4F1EA" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+  <text x="640" y="592" fill="#F4F1EA" font-family="monospace" font-size="20">∫₀^π  sin(x) · e^(-αx) dx  =  (1 + e^(-απ)) / (1 + α²)</text>
+
+  <rect x="590" y="660" width="430" height="216" rx="14" fill="#0E1116" stroke="#34D399" stroke-opacity="0.35"/>
+  <text x="626" y="708" fill="#34D399" font-family="monospace" font-size="18">SUPABASE REALTIME ENGINE</text>
+  <text x="626" y="756" fill="#F4F1EA" font-family="monospace" font-size="16">• Auth + Row-Level Security</text>
+  <text x="626" y="794" fill="#F4F1EA" font-family="monospace" font-size="16">• Adaptive Spaced Repetition</text>
+  <text x="626" y="832" fill="#9CA3AF" font-family="monospace" font-size="16">• Past-Paper Timed Drills</text>
+
+  <rect x="1050" y="660" width="440" height="216" rx="14" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="1086" y="708" fill="#D4AF37" font-family="monospace" font-size="18">PROVEN STUDENT IMPACT</text>
+  <text x="1086" y="766" fill="#F4F1EA" font-family="sans-serif" font-size="44" font-weight="700">70% A-Pass</text>
+  <text x="1086" y="814" fill="#9CA3AF" font-family="monospace" font-size="16">Built from Yasandu's Combined Maths</text>
+  <text x="1086" y="840" fill="#9CA3AF" font-family="monospace" font-size="16">tutoring pedagogy in Sri Lanka</text>
+</svg>

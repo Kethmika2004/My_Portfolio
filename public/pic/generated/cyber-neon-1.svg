@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">HYPRLAND // WAYBAR // NEOVIM // DOTFILES</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">Cyber Neon Desktop — Reproducible Linux Workspace</text>
+
+  <!-- Simulated Waybar -->
+  <rect x="110" y="210" width="1380" height="44" rx="10" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="138" y="238" fill="#D4AF37" font-family="monospace" font-size="16">[1:CODE]  [2:TERM]  [3:ML]  [4:DOCS]</text>
+  <text x="690" y="238" fill="#F4F1EA" font-family="monospace" font-size="16">Hyprland Wayland • 60Hz</text>
+  <text x="1220" y="238" fill="#34D399" font-family="monospace" font-size="16">CPU 8%  RAM 3.2G  ● NET</text>
+
+  <!-- Left Tiled Window: Neovim -->
+  <rect x="110" y="278" width="840" height="610" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <text x="142" y="320" fill="#D4AF37" font-family="monospace" font-size="16">NVIM v0.10 — ~/.config/hypr/hyprland.conf</text>
+  <g font-family="monospace" font-size="16">
+    <text x="142" y="370" fill="#9CA3AF">01  # Harmonic Tiling &amp; Compositor Rules</text>
+    <text x="142" y="405" fill="#F4F1EA">02  general {</text>
+    <text x="142" y="440" fill="#34D399">03    gaps_in = 6</text>
+    <text x="142" y="475" fill="#34D399">04    gaps_out = 12</text>
+    <text x="142" y="510" fill="#D4AF37">05    border_size = 2</text>
+    <text x="142" y="545" fill="#F4F1EA">06    layout = dwindle</text>
+    <text x="142" y="580" fill="#F4F1EA">07  }</text>
+    <text x="142" y="625" fill="#9CA3AF">08  # Hardware-accelerated blur &amp; bezier animations</text>
+    <text x="142" y="660" fill="#F4F1EA">09  decoration { rounding = 10; blur { enabled = true } }</text>
+    <text x="142" y="705" fill="#34D399">10  bind = SUPER, Return, exec, kitty</text>
+    <text x="142" y="740" fill="#34D399">11  bind = SUPER, D, exec, rofi -show drun</text>
+    <text x="142" y="785" fill="#D4AF37">12  # Version-controlled install.sh symlink orchestrator</text>
+  </g>
+  <rect x="110" y="846" width="840" height="42" rx="8" fill="#181C24"/>
+  <text x="142" y="872" fill="#34D399" font-family="monospace" font-size="15">NORMAL  |  hyprland.conf  |  UTF-8  |  LSP Active</text>
+
+  <!-- Right Top Window: Fastfetch -->
+  <rect x="974" y="278" width="516" height="294" rx="12" fill="#0E1116" stroke="#34D399" stroke-opacity="0.35"/>
+  <text x="1006" y="320" fill="#34D399" font-family="monospace" font-size="16">kethmika@arch-hyprland ~ $ fastfetch</text>
+  <g font-family="monospace" font-size="16">
+    <text x="1006" y="368" fill="#D4AF37">OS      </text><text x="1110" y="368" fill="#F4F1EA">Linux (Wayland / Hyprland)</text>
+    <text x="1006" y="404" fill="#D4AF37">WM      </text><text x="1110" y="404" fill="#F4F1EA">Hyprland Dynamic Tiling</text>
+    <text x="1006" y="440" fill="#D4AF37">BAR     </text><text x="1110" y="440" fill="#F4F1EA">Custom Waybar + CSS</text>
+    <text x="1006" y="476" fill="#D4AF37">EDITOR  </text><text x="1110" y="476" fill="#F4F1EA">Neovim (Lua + Lazy.nvim)</text>
+    <text x="1006" y="512" fill="#D4AF37">SHELL   </text><text x="1110" y="512" fill="#34D399">Bash / Zsh + Automation</text>
+  </g>
+
+  <!-- Right Bottom Window: Dotfiles Tree -->
+  <rect x="974" y="594" width="516" height="294" rx="12" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="1006" y="636" fill="#D4AF37" font-family="monospace" font-size="16">REPOSITORY STRUCTURE</text>
+  <g font-family="monospace" font-size="16" fill="#9CA3AF">
+    <text x="1006" y="680">├── hypr/         (keybinds, rules, shaders)</text>
+    <text x="1006" y="716">├── waybar/       (jsonc modules, theme css)</text>
+    <text x="1006" y="752">├── nvim/         (treesitter, telescope, lsp)</text>
+    <text x="1006" y="788">├── scripts/      (wallpaper, power, audio)</text>
+    <text x="1006" y="824" fill="#34D399">└── install.sh    (one-command bootstrap)</text>
+  </g>
+</svg>

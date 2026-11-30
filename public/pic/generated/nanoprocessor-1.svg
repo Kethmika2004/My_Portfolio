@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">VHDL // ARTIX-7 FPGA // HARVARD ARCHITECTURE</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">4-Bit Nanoprocessor Datapath &amp; 4-ISA Control Unit</text>
+
+  <rect x="110" y="230" width="320" height="220" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <text x="142" y="278" fill="#D4AF37" font-family="monospace" font-size="20">PROGRAM ROM</text>
+  <text x="142" y="320" fill="#F4F1EA" font-family="monospace" font-size="16">12-bit Instruction Bus</text>
+  <text x="142" y="352" fill="#9CA3AF" font-family="monospace" font-size="15">OP[11:10] | Ra[9:7]</text>
+  <text x="142" y="384" fill="#9CA3AF" font-family="monospace" font-size="15">Rb[6:4]   | Imm[3:0]</text>
+  <text x="142" y="422" fill="#34D399" font-family="monospace" font-size="15">3-bit PC + Adder + Mux</text>
+
+  <rect x="110" y="510" width="320" height="340" rx="12" fill="#0E1116" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="142" y="558" fill="#34D399" font-family="monospace" font-size="20">4-ISA DECODER</text>
+  <text x="142" y="610" fill="#F4F1EA" font-family="monospace" font-size="17">00 : ADD  Ra, Rb</text>
+  <text x="142" y="655" fill="#F4F1EA" font-family="monospace" font-size="17">01 : NEG  Ra (2's comp)</text>
+  <text x="142" y="700" fill="#F4F1EA" font-family="monospace" font-size="17">10 : MOVI Ra, d[3:0]</text>
+  <text x="142" y="745" fill="#F4F1EA" font-family="monospace" font-size="17">11 : JZR  Ra, addr</text>
+  <text x="142" y="810" fill="#9CA3AF" font-family="monospace" font-size="15">LoadSel, RegEn, AddSub, JumpFlag</text>
+
+  <rect x="540" y="230" width="440" height="620" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="576" y="278" fill="#D4AF37" font-family="monospace" font-size="20">8× 4-BIT REGISTER BANK</text>
+  <g font-family="monospace" font-size="17">
+    <rect x="576" y="308" width="368" height="52" rx="8" fill="#181C24" stroke="#F4F1EA" stroke-opacity="0.15"/>
+    <text x="600" y="341" fill="#9CA3AF">R0  =  0000  (Hardwired Zero)</text>
+    <rect x="576" y="374" width="368" height="52" rx="8" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.3"/>
+    <text x="600" y="407" fill="#F4F1EA">R1  :  4-bit D-FF Register</text>
+    <rect x="576" y="440" width="368" height="52" rx="8" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.3"/>
+    <text x="600" y="473" fill="#F4F1EA">R2  :  4-bit D-FF Register</text>
+    <rect x="576" y="506" width="368" height="52" rx="8" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.3"/>
+    <text x="600" y="539" fill="#F4F1EA">R3  :  4-bit D-FF Register</text>
+    <rect x="576" y="572" width="368" height="52" rx="8" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.3"/>
+    <text x="600" y="605" fill="#F4F1EA">R4..R6 : General Purpose</text>
+    <rect x="576" y="638" width="368" height="52" rx="8" fill="#181C24" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="600" y="671" fill="#34D399">R7  →  7-Seg Display + LEDs</text>
+  </g>
+  <text x="576" y="750" fill="#9CA3AF" font-family="monospace" font-size="15">3-to-8 Decoder Write Enable</text>
+  <text x="576" y="782" fill="#9CA3AF" font-family="monospace" font-size="15">Dual 8-way 4-bit Read Multiplexers</text>
+  <text x="576" y="814" fill="#D4AF37" font-family="monospace" font-size="15">Slow Clock Divider (100 MHz → ~1 Hz)</text>
+
+  <rect x="1080" y="230" width="410" height="360" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <text x="1116" y="278" fill="#D4AF37" font-family="monospace" font-size="20">4-BIT ADD / SUB UNIT</text>
+  <text x="1116" y="334" fill="#F4F1EA" font-family="monospace" font-size="17">Ripple-Carry Full Adders</text>
+  <text x="1116" y="376" fill="#9CA3AF" font-family="monospace" font-size="16">XOR Inverter for 2's Complement</text>
+  <text x="1116" y="426" fill="#34D399" font-family="monospace" font-size="16">FLAGS: Overflow | Zero | Carry</text>
+  <rect x="1116" y="468" width="338" height="84" rx="8" fill="#181C24" stroke="#34D399" stroke-opacity="0.3"/>
+  <text x="1140" y="504" fill="#F4F1EA" font-family="monospace" font-size="16">Target: Xilinx Basys 3</text>
+  <text x="1140" y="532" fill="#34D399" font-family="monospace" font-size="15">Artix-7 XC7A35T Synthesized</text>
+
+  <rect x="1080" y="630" width="410" height="220" rx="12" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.14"/>
+  <text x="1116" y="678" fill="#D4AF37" font-family="monospace" font-size="18">VIVADO TIMING &amp; SIM</text>
+  <text x="1116" y="726" fill="#34D399" font-family="monospace" font-size="16">• Behavioral Testbench: PASS</text>
+  <text x="1116" y="764" fill="#F4F1EA" font-family="monospace" font-size="16">• LUT Utilization: Minimal</text>
+  <text x="1116" y="802" fill="#F4F1EA" font-family="monospace" font-size="16">• On-Board Hardware Verified</text>
+
+  <line x1="430" y1="340" x2="540" y2="340" stroke="#D4AF37" stroke-width="2"/>
+  <line x1="430" y1="680" x2="540" y2="680" stroke="#34D399" stroke-width="2"/>
+  <line x1="980" y1="410" x2="1080" y2="410" stroke="#D4AF37" stroke-width="2"/>
+</svg>

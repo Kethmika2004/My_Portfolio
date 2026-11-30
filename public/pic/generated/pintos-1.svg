@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F4F1EA" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#0B0D10"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow1)"/>
+  <rect x="64" y="56" width="1472" height="888" rx="16" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.1"/>
+  <text x="110" y="118" fill="#D4AF37" font-family="monospace" font-size="18" letter-spacing="3">PINTOS x86 KERNEL // USERPROG ARCHITECTURE</text>
+  <text x="110" y="164" fill="#F4F1EA" font-family="sans-serif" font-size="38" font-weight="700">User Stack Argument Passing &amp; Safe Memory Validation</text>
+  <circle cx="1445" cy="108" r="7" fill="#34D399"/>
+  <text x="1320" y="114" fill="#34D399" font-family="monospace" font-size="16">QEMU x86 LIVE</text>
+
+  <!-- Memory stack column -->
+  <rect x="110" y="220" width="560" height="660" rx="12" fill="#0E1116" stroke="#D4AF37" stroke-opacity="0.28"/>
+  <text x="142" y="264" fill="#D4AF37" font-family="monospace" font-size="18">VIRTUAL MEMORY LAYOUT (PHYS_BASE = 0xC0000000)</text>
+
+  <rect x="142" y="294" width="496" height="66" rx="8" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <text x="166" y="333" fill="#F4F1EA" font-family="monospace" font-size="18">0xC0000000  KERNEL SPACE (Protected Ring 0)</text>
+
+  <rect x="142" y="382" width="496" height="72" rx="8" fill="#13161C" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="166" y="416" fill="#34D399" font-family="monospace" font-size="17">argv[n-1] ... argv[0] strings (word-aligned)</text>
+  <text x="166" y="440" fill="#9CA3AF" font-family="monospace" font-size="14">4-byte alignment padding + null sentinel argv[argc]=0</text>
+
+  <rect x="142" y="472" width="496" height="72" rx="8" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.16"/>
+  <text x="166" y="506" fill="#F4F1EA" font-family="monospace" font-size="17">&amp;argv[n-1] ... &amp;argv[0]  →  argv  →  argc</text>
+  <text x="166" y="530" fill="#9CA3AF" font-family="monospace" font-size="14">Fake return address (0x00000000) pushed at %esp</text>
+
+  <rect x="142" y="562" width="496" height="68" rx="8" fill="#13161C" stroke="#D4AF37" stroke-opacity="0.3"/>
+  <text x="166" y="602" fill="#D4AF37" font-family="monospace" font-size="17">↓ Stack Grows Downward   |   is_user_vaddr(uaddr)</text>
+
+  <rect x="142" y="652" width="496" height="68" rx="8" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.12"/>
+  <text x="166" y="692" fill="#9CA3AF" font-family="monospace" font-size="17">0x08048000  ELF Code / Data / BSS Segments</text>
+
+  <rect x="142" y="742" width="496" height="106" rx="8" fill="#0B0D10" stroke="#34D399" stroke-opacity="0.25"/>
+  <text x="166" y="778" fill="#34D399" font-family="monospace" font-size="16">validate_user_ptr(const void *uaddr):</text>
+  <text x="166" y="806" fill="#F4F1EA" font-family="monospace" font-size="15">if (!uaddr || !is_user_vaddr(uaddr) ||</text>
+  <text x="166" y="830" fill="#F4F1EA" font-family="monospace" font-size="15">    !pagedir_get_page(curr-&gt;pagedir, uaddr)) exit(-1);</text>
+
+  <!-- Right side: Syscall Dispatch & Process Sync -->
+  <rect x="716" y="220" width="774" height="314" rx="12" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.12"/>
+  <text x="748" y="264" fill="#D4AF37" font-family="monospace" font-size="18">INT 0x30 SYSCALL DISPATCHER</text>
+  <g font-family="monospace" font-size="17">
+    <rect x="748" y="294" width="220" height="58" rx="8" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.35"/>
+    <text x="774" y="330" fill="#F4F1EA">SYS_EXEC (pid_t)</text>
+    <rect x="992" y="294" width="220" height="58" rx="8" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.35"/>
+    <text x="1018" y="330" fill="#F4F1EA">SYS_WAIT (sema)</text>
+    <rect x="1236" y="294" width="220" height="58" rx="8" fill="#181C24" stroke="#D4AF37" stroke-opacity="0.35"/>
+    <text x="1262" y="330" fill="#F4F1EA">SYS_EXIT (status)</text>
+
+    <rect x="748" y="374" width="220" height="58" rx="8" fill="#13161C" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="774" y="410" fill="#34D399">SYS_CREATE / REMOVE</text>
+    <rect x="992" y="374" width="220" height="58" rx="8" fill="#13161C" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="1018" y="410" fill="#34D399">SYS_OPEN / CLOSE</text>
+    <rect x="1236" y="374" width="220" height="58" rx="8" fill="#13161C" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="1262" y="410" fill="#34D399">SYS_READ / WRITE</text>
+
+    <rect x="748" y="454" width="708" height="54" rx="8" fill="#13161C" stroke="#F4F1EA" stroke-opacity="0.14"/>
+    <text x="774" y="487" fill="#9CA3AF">Global filesys_lock + file_deny_write() on active ELF executables</text>
+  </g>
+
+  <rect x="716" y="564" width="774" height="316" rx="12" fill="#0E1116" stroke="#F4F1EA" stroke-opacity="0.12"/>
+  <text x="748" y="608" fill="#D4AF37" font-family="monospace" font-size="18">GDB &amp; QEMU VERIFICATION TRACE</text>
+  <g font-family="monospace" font-size="16">
+    <text x="748" y="652" fill="#34D399">$ pintos --qemu -- -q run 'args-multiple some arguments for you!'</text>
+    <text x="748" y="688" fill="#9CA3AF">Executing 'args-multiple some arguments for you!':</text>
+    <text x="748" y="718" fill="#F4F1EA">(args) begin  |  argc = 5  |  argv[0] = 'args-multiple'</text>
+    <text x="748" y="748" fill="#F4F1EA">(args) argv[1..4] verified at 4-byte aligned stack boundary</text>
+    <text x="748" y="778" fill="#34D399">args-multiple: exit(0)  [PASS]</text>
+    <text x="748" y="814" fill="#34D399">multi-oom / rox-multichild / sc-bad-arg / wait-killed  [PASS]</text>
+    <text x="748" y="848" fill="#D4AF37">Kernel: PintOS 1.0-kethmika x86-i386 SMP PREEMPT</text>
+  </g>
+</svg>
