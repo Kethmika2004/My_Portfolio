@@ -11,7 +11,7 @@ interface TerminalLine {
   text: string;
 }
 
-const QUICK_COMMANDS = ['help', 'whoami', 'iymc', 'uname -a', 'projects', 'secret'];
+const QUICK_COMMANDS = ['help', 'whoami', 'cv', 'iymc', 'uname -a', 'projects', 'secret'];
 
 export const DeveloperTerminal: React.FC = () => {
   const { isTerminalOpen, setTerminalOpen, discoverSecret } = useSecrets();
@@ -81,6 +81,7 @@ export const DeveloperTerminal: React.FC = () => {
         { type: 'output', text: '  iymc           IYMC Sri Lanka Ambassadorship & MathSoc leadership' },
         { type: 'output', text: '  uname -a       Print custom PintOS x86 kernel telemetry' },
         { type: 'output', text: '  contact        Display GitHub, LinkedIn & Email' },
+        { type: 'output', text: '  cv             Open Yasandu’s updated CV PDF in a new tab' },
         { type: 'output', text: '  secret         Run classified harmonic override' },
         { type: 'output', text: '  clear          Clear terminal buffer' }
       );
@@ -148,6 +149,12 @@ export const DeveloperTerminal: React.FC = () => {
           text: 'Verified on: QEMU i386 + GDB · Repo: github.com/Kethmika2004/PintOS-UserProg',
         }
       );
+    } else if (lower === 'cv' || lower === 'resume') {
+      out.push(
+        { type: 'accent', text: 'Curriculum Vitae — Yasandu Kethmika' },
+        { type: 'emerald', text: `Opening ${PROFILE.cvUrl} in a new browser tab...` }
+      );
+      window.open(PROFILE.cvUrl, '_blank', 'noopener,noreferrer');
     } else if (lower === 'contact') {
       out.push(
         { type: 'accent', text: 'Direct Channels:' },

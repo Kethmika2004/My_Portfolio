@@ -7,6 +7,7 @@ import { PROFILE, PROJECTS } from '../data/portfolioData';
 interface ChatAction {
   label: string;
   to: string;
+  external?: boolean;
 }
 
 interface ChatMessage {
@@ -27,8 +28,27 @@ function buildConciergeReply(query: string): {
   text: string;
   actions?: ChatAction[];
   autoNavigateTo?: string;
+  autoOpenExternal?: string;
 } {
   const q = query.toLowerCase();
+
+  if (
+    q === 'cv' ||
+    q.includes(' cv') ||
+    q.includes('cv ') ||
+    q.includes('resume') ||
+    q.includes('curriculum vitae') ||
+    q.includes('pdf')
+  ) {
+    return {
+      text: 'Opening **Yasandu Kethmika’s updated Academic CV (PDF)** in a new tab. You can also click the button below anytime to view or download it directly.',
+      actions: [
+        { label: 'View CV (PDF)', to: PROFILE.cvUrl, external: true },
+        { label: 'About & Credentials', to: '/about' },
+      ],
+      autoOpenExternal: PROFILE.cvUrl,
+    };
+  }
 
   // Direct project opening commands
   if (q.includes('kandypack')) {
@@ -204,7 +224,9 @@ export const AiConcierge: React.FC = () => {
       ];
     });
 
-    if (reply.autoNavigateTo) {
+    if (reply.autoOpenExternal) {
+      window.open(reply.autoOpenExternal, '_blank', 'noopener,noreferrer');
+    } else if (reply.autoNavigateTo) {
       navigate(reply.autoNavigateTo);
     }
   };
@@ -287,20 +309,33 @@ export const AiConcierge: React.FC = () => {
 
                   {msg.actions && msg.actions.length > 0 && (
                     <div className="mt-2 flex flex-wrap gap-1.5">
-                      {msg.actions.map((action) => (
-                        <button
-                          key={action.to + action.label}
-                          type="button"
-                          onClick={() => {
-                            navigate(action.to);
-                            setIsOpen(false);
-                          }}
-                          className="inline-flex items-center gap-1 rounded-lg border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-2.5 py-1 font-mono text-[11px] text-[#D4AF37] transition-colors hover:bg-[#D4AF37] hover:text-[#0B0D10] cursor-pointer"
-                        >
-                          {action.label}
-                          <ArrowUpRight className="h-3 w-3" />
-                        </button>
-                      ))}
+                      {msg.actions.map((action) =>
+                        action.external ? (
+                          <a
+                            key={action.to + action.label}
+                            href={action.to}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 rounded-lg border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-2.5 py-1 font-mono text-[11px] text-[#D4AF37] transition-colors hover:bg-[#D4AF37] hover:text-[#0B0D10]"
+                          >
+                            {action.label}
+                            <ArrowUpRight className="h-3 w-3" />
+                          </a>
+                        ) : (
+                          <button
+                            key={action.to + action.label}
+                            type="button"
+                            onClick={() => {
+                              navigate(action.to);
+                              setIsOpen(false);
+                            }}
+                            className="inline-flex items-center gap-1 rounded-lg border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-2.5 py-1 font-mono text-[11px] text-[#D4AF37] transition-colors hover:bg-[#D4AF37] hover:text-[#0B0D10] cursor-pointer"
+                          >
+                            {action.label}
+                            <ArrowUpRight className="h-3 w-3" />
+                          </button>
+                        )
+                      )}
                     </div>
                   )}
                 </div>

@@ -3,8 +3,10 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
+  ArrowUpRight,
   Award,
   Cpu,
+  FileText,
   Music,
   Sigma,
   Sparkles,
@@ -92,6 +94,17 @@ export const HomePage: React.FC = () => {
                 >
                   About &amp; Achievements
                 </Link>
+
+                <a
+                  href={PROFILE.cvUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#F4F1EA]/15 bg-[#13161C] px-5 py-3.5 font-heading text-sm font-medium text-[#F4F1EA] transition-all hover:border-[#D4AF37]/60 hover:text-[#D4AF37]"
+                >
+                  <FileText className="h-4 w-4 text-[#D4AF37]" />
+                  <span>View CV</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
 
                 <button
                   type="button"

@@ -40,6 +40,7 @@ export const PROFILE = {
   email: 'kethmikakadyasandu@gmail.com',
   github: 'https://github.com/Kethmika2004',
   linkedin: 'https://www.linkedin.com/in/yasandu-kethmika-88a428337/',
+  cvUrl: '/Yasandu_Kethmika_CV.pdf',
   heroPortrait: '/pic/hero-portrait.png',
   focusAreas: [
     'AI Engineering',
