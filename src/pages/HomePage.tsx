@@ -10,19 +10,15 @@ import {
   Music,
   Sigma,
   Sparkles,
-  Terminal,
 } from 'lucide-react';
 import { HarmonicWaveCanvas } from '../components/HarmonicWaveCanvas';
 import { HeroPortrait } from '../components/HeroPortrait';
 import { FeaturedSlider } from '../components/FeaturedSlider';
 import { PROFILE, PROJECTS } from '../data/portfolioData';
-import { useSecrets } from '../context/SecretsContext';
 
 const FEATURED_PROJECTS = PROJECTS.filter((p) => p.featured);
 
 export const HomePage: React.FC = () => {
-  const { toggleTerminal } = useSecrets();
-
   return (
     <div className="relative">
       {/* HERO SECTION WITH SUBTLE HARMONIC SINE WAVE CANVAS */}
@@ -105,15 +101,6 @@ export const HomePage: React.FC = () => {
                   <span>View CV</span>
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
-
-                <button
-                  type="button"
-                  onClick={toggleTerminal}
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#34D399]/25 bg-[#34D399]/[0.07] px-4 py-3.5 font-mono text-xs text-[#34D399] transition-all hover:border-[#34D399]/60 hover:bg-[#34D399]/12 cursor-pointer"
-                >
-                  <Terminal className="h-3.5 w-3.5" />
-                  Run Terminal
-                </button>
               </div>
             </motion.div>
 
